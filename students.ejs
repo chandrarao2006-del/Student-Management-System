@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/style.css">
+    <title>Students List</title>
+</head>
+<body>
+
+<h1>Registered Students</h1>
+
+<div id="flash"></div>
+
+<ul id="studentsList"></ul>
+
+<div id="editForm" style="display:none; border:1px solid #ccc; padding:15px; margin-top:20px;">
+    <h2>Edit Student</h2>
+    <input type="hidden" id="editId">
+    <input type="text" id="editName" placeholder="Enter Name" required>
+    <br><br>
+    <input type="email" id="editEmail" placeholder="Enter Email" required>
+    <br><br>
+    <button onclick="saveEdit()">Save</button>
+    <button onclick="cancelEdit()">Cancel</button>
+</div>
+
+<a href="/">Add Another Student</a>
+
+<script src="/js/app.js"></script>
+
+</body>
+</html>
